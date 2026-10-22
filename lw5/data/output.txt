@@ -1,0 +1,10 @@
+Hello, world, How are you,
+This is a test, commas, periods, Semicolons, and colons,
+Questions, Exclamations, Quotes ,Hello, and ,world,,
+Brackets ,text,, ,list,, ,object,,
+Numbers, 123, 456,78, date, 22,10,2026,
+Русский текст, Привет, мир, Как дела,
+Пунктуация , тире, многоточие, и кавычки ,пример,,
+No punctuation in this line
+
+End of test,
